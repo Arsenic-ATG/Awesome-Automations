@@ -61,6 +61,7 @@ This repository is full of automations that will make some tedious daily tasks e
 1. 🌐 [Map-It](https://github.com/Arsenic-ATG/Map-It)
 2. 🌐 [“I’m feeling lucky” google Search](https://github.com/Arsenic-ATG/I-am-Feeling-Lucky)
 3. 🌐 [Download all xkcd-comics](https://github.com/Arsenic-ATG/xkcd-comics)
+4. 🌐 [Job Search Automation Workflows (n8n, Make, Pipedream, Activepieces, Zapier, IFTTT & GitHub Actions)](https://github.com/Tivrin/job-search-automation-workflows)
 
 ## Have you got a boring task to automate? 😃
 
